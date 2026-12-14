@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050a08">
+<meta name="description" content="Kishan Ethical Hacker - Learn cybersecurity, networking, Linux and Python responsibly.">
+<title>KISHAN ETHICAL HACKER | Cyber Security</title>
+<style>
+:root{--bg:#050a08;--panel:#0b1911;--green:#20ff75;--muted:#b5c9ba}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:var(--bg);color:#eafff0;font-family:Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#07120d;border-bottom:1px solid #164c2c;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{color:var(--green);font-weight:800;letter-spacing:1px}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--green)}
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:45px 18px;background:radial-gradient(ellipse at center,#123522 0%,#050a08 70%)}
+.tag{color:var(--green);border:1px solid var(--green);border-radius:30px;padding:8px 16px;margin-bottom:24px;font-size:12px;letter-spacing:2px}
+h1{font-size:clamp(32px,7vw,66px);color:var(--green);text-shadow:0 0 20px #16e66b}
+.hero p{color:var(--muted);line-height:1.8;margin:18px 0 22px}
+.btn{display:inline-block;padding:13px 22px;margin:6px;background:var(--green);color:#001a09;text-decoration:none;border:1px solid var(--green);border-radius:7px;font-weight:bold;cursor:pointer}
+.btn.outline{background:transparent;color:var(--green)}
+section{padding:70px 8%}
+.heading{text-align:center;color:var(--green);font-size:29px;margin-bottom:32px}
+.about{max-width:760px;margin:auto;text-align:center;line-height:1.9;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid #164c2c;border-radius:12px;padding:23px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--green);box-shadow:0 0 16px #123d25}
+.card h3{color:var(--green);margin-bottom:11px}
+.card p{color:var(--muted);font-size:14px;line-height:1.7}
+.contact{text-align:center;background:#08150d}
+input{width:100%;padding:12px;background:#07120d;border:1px solid var(--green);color:white;border-radius:7px;margin:12px 0}
+.result{color:var(--green);font-size:13px;line-height:1.6;margin-top:10px}
+footer{text-align:center;padding:24px;color:#829487;border-top:1px solid #164c2c;font-size:13px}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center;gap:12px}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">KISHAN EH</div>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#learn">Learn</a><a href="#tools">Tools</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <div class="tag">CYBER SECURITY ENTHUSIAST</div>
+  <h1>KISHAN ETHICAL HACKER</h1>
+  <p>Learn • Explore • Secure • Protect<br>Building knowledge for a safer digital world.</p>
+  <div><a class="btn" href="#learn">Start Learning</a><a class="btn outline" href="#about">About Me</a></div>
+</div>
+
+<section id="about">
+  <h2 class="heading">ABOUT ME</h2>
+  <div class="about">
+    <p>Hello! I am Kishan, a cybersecurity enthusiast. I am learning computer networking, Linux, Python and online safety. My goal is to understand technology and help protect digital spaces. I believe in responsible learning and testing only systems where I have permission.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="heading">MY LEARNING SKILLS</h2>
+  <div class="grid">
+    <article class="card"><h3>Linux</h3><p>Learning terminal commands, files and operating-system basics.</p></article>
+    <article class="card"><h3>Python</h3><p>Learning programming fundamentals and simple automation.</p></article>
+    <article class="card"><h3>Networking</h3><p>Understanding IP addresses, DNS, HTTP and network protocols.</p></article>
+    <article class="card"><h3>Cyber Security</h3><p>Learning privacy, account safety and security fundamentals.</p></article>
+  </div>
+</section>
+
+<section id="learn">
+  <h2 class="heading">LEARNING ZONE</h2>
+  <div class="grid">
+    <article class="card"><h3>01. Networking</h3><p>Learn IP addresses, DNS, ports and protocols.</p></article>
+    <article class="card"><h3>02. Linux Basics</h3><p>Understand the terminal, files and permissions.</p></article>
+    <article class="card"><h3>03. Python Basics</h3><p>Learn variables, loops, functions and safe scripts.</p></article>
+    <article class="card"><h3>04. Web Security</h3><p>Learn HTTPS, cookies, passwords and common web-safety concepts.</p></article>
+  </div>
+</section>
+
+<section id="tools">
+  <h2 class="heading">CYBER LEARNING TOOLS</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>URL Format Checker</h3>
+      <p>Checks URL formatting and whether HTTPS is used. It does not scan for malware or guarantee a site is safe.</p>
+      <input id="url" type="url" placeholder="https://example.com" aria-label="Website URL">
+      <button class="btn" type="button" onclick="checkURL()">Check URL</button>
+      <div class="result" id="urlResult" aria-live="polite"></div>
+    </article>
+    <article class="card">
+      <h3>Cyber Safety Quiz</h3>
+      <p>Test one basic cybersecurity concept.</p>
+      <button class="btn" type="button" onclick="quiz()">Start Quiz</button>
+      <div class="result" id="quizResult" aria-live="polite"></div>
+    </article>
+    <article class="card"><h3>Safe Practice</h3><p>Practice only in your own lab or on systems where you have clear permission.</p></article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="heading">CONTACT ME</h2>
+  <p>Connect with KISHAN ETHICAL HACKER</p>
+  <a class="btn" href="https://t.me/Illuminati000011" target="_blank" rel="noopener noreferrer">Telegram: @Illuminati000011</a>
+</section>
+</main>
+
+<footer>© 2026 KISHAN ETHICAL HACKER · Learn Ethically · Stay Secure</footer>
+
+<script>
+function checkURL(){
+  const value=document.getElementById('url').value.trim();
+  const output=document.getElementById('urlResult');
+  try{
+    const parsed=new URL(value);
+    if(!['http:','https:'].includes(parsed.protocol)) throw new Error();
+    let message='URL format looks valid. ';
+    message+=parsed.protocol==='https:'?'HTTPS is specified. ':'Warning: HTTPS is not used. ';
+    if(parsed.username||parsed.password) message+='The URL contains embedded login information. ';
+    output.textContent=message+'This basic check cannot determine whether a website is trustworthy.';
+  }catch{output.textContent='Enter a valid address beginning with http:// or https://.';}
+}
+function quiz(){
+  const answer=prompt('What does HTTPS help provide?\\n1. More secure communication\\n2. Free internet\\n3. Unlimited storage\\n\\nEnter 1, 2 or 3:');
+  const output=document.getElementById('quizResult');
+  output.textContent=answer==='1'?'Correct! HTTPS helps protect communication.':'The correct answer is 1: more secure communication.';
+}
+</script>
+</body>
+</html>
